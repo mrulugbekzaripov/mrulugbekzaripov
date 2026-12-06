@@ -1,16 +1,14 @@
-## Hi there 👋
+# Зарипов Улугбек Гуломович
 
-<!--
-**mrulugbekzaripov/mrulugbekzaripov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Android-разработчик · Kotlin**  
+Ulugbek Zaripov · Android Developer
 
-Here are some ideas to get you started:
+## Проекты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### AUREL · Личные финансы
+
+Android-приложение для учёта доходов, расходов, счетов и долгов. Операции можно вводить короткими фразами, например «кофе 300» или «вернул брату 4000 наличными».
+
+### Live Subtitles · Субтитры для Android
+
+Прототип, который распознаёт английскую речь из внутреннего аудио Android и показывает русские субтитры поверх других приложений. Захват звука — AudioPlaybackCapture, локальное распознавание речи — Whisper.
